@@ -1,1 +1,1 @@
-# Data-structure-27
+#include <stdio.h>Int main(){Intprice[5]={300,150,200,100,250};Int I,j,min,temp;For(i=0;i<4;i++){Min=I;For(j=i+1;j<5;j++){If(price[j] < price[min])Min=j;}Temp=price[i];Price[i]=price[min];Price[min]=temp;}Printf(“Sorted Product Prices:\n”);For(i=0;i<5;i++)Printf(“%d “,price[i]);Return 0;}OUTPUT 43Sorted Product Prices:100 150 200 250 300
